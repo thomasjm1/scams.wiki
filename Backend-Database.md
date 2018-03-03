@@ -26,7 +26,7 @@ The messaging realm must provide the necessary functionality for sending and rec
 * ID [integer, auto]
 * Sender ID [integer, foreign key]
 * Recipient ID [integer, foreign key]
-* Content [String]
+* Content [JSON]
 * Creation Timestamp [timestamp]
 * Server received timestamp [timestamp]
 * status [enum]
