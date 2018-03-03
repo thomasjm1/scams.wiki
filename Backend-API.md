@@ -9,6 +9,12 @@ The backend API runs on Google App Engine. It is developed in Python 3 using the
 
 The API provides several functions necessary for the application. Each API call expects to send and receive JSON objects.
 
+### Register Client
+
+Route: POST /clients
+
+This API allows clients to register themselves with the server.
+
 ### Send Message
 
 Route: POST /messages
