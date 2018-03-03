@@ -24,8 +24,8 @@ The messaging realm must provide the necessary functionality for sending and rec
 
 ### Table
 * ID [integer, auto]
-* Sender ID [String]
-* Recipient ID [String]
+* Sender ID [integer, foreign key]
+* Recipient ID [integer, foreign key]
 * Content [String]
 * Creation Timestamp [timestamp]
 * Server received timestamp [timestamp]
