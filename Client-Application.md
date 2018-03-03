@@ -17,7 +17,7 @@ QR code to connect to other users such as Reviewers. Lists current Reviewers.
 
 # History Page
 
-List of calls that were blocked or marked suspicious.
+List of calls that were blocked or marked suspicious. Or for Reviewer: list of past calls reviewed.
 
 # Settings
 
