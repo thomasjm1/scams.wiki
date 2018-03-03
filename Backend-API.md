@@ -37,11 +37,22 @@ This function retrieves a set of messages for a specific client application. The
 
 Each message returned will contain the following information:
 
+* identifier [string]
 * sender [string]
 * recipient [string]
 * content [string]
 * creation timestamp [timestamp]
 * server received timestamp [timestamp]
+
+### Acknowledge Message
+
+Route: POST /messages/acknowledge
+
+This function allows a client to mark a message as received, invalid, etc. It expects the following:
+
+* Message identifier [string]
+* status [enum]
+* details [JSON]
 
 ### Post Telemetry
 
