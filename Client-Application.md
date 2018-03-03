@@ -1,5 +1,9 @@
 The client application is developed for Android.
 
+# First Run Screen
+
+On the first run of the application, the user can choose to be a Primary User or a Reviewer.
+
 # Notifications
 
 The client application will receive notifications from the backend server with content from the other clients. For example, the Primary User's application will send a message to the Reviewer's application with their call details to detect potential scams.
