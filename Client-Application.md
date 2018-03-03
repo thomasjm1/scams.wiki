@@ -10,6 +10,11 @@ The client application will receive notifications from the backend server with c
 
 QR code to connect to other users such as Reviewers. Lists current Reviewers.
 
+## Add Reviewer/User
+
+1. Show QR code or Scan QR code
+2. Enter details (name, phone number, etc)
+
 # History Page
 
 List of calls that were blocked or marked suspicious.
