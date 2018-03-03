@@ -8,7 +8,7 @@ The client identities must provide some details on clients connecting to the ser
 
 ### Table
 
-* ID [integer]
+* ID [integer, auto]
 * Identifier [string]
 * Profile [JSON]
 * recovery [JSON]
@@ -23,6 +23,7 @@ The rows must persist as long as the client is in use. Users can delete their ac
 The messaging realm must provide the necessary functionality for sending and receiving messages. Messages have short lifetimes. 
 
 ### Table
+* ID [integer, auto]
 * Sender ID [String]
 * Recipient ID [String]
 * Content [String]
@@ -32,5 +33,15 @@ The messaging realm must provide the necessary functionality for sending and rec
 * Recipient received timestamp [timestamp]
 
 ## Telemetry
+
+Telemetry stores events from the clients for purposes of improving the application.
+
+### Table
+
+* ID [integer, auto]
+* Type [string]
+* content [JSON]
+* creation timestamp [timestamp]
+* received timestamp [timestamp]
 
 ## Logging
